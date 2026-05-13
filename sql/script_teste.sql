@@ -1,0 +1,1 @@
+INSERT INTO Fato_Notas (nu_inscricao, id_candidato) VALUES (123456789, 999);
